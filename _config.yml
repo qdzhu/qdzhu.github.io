@@ -1,7 +1,7 @@
 # site settings
 
 title: Qindan Zhu
-description: 
+description: "Qindan Zhu is an atmospheric scientist studying air pollution and chemistry-climate interactions using satellite remote sensing, field observations, chemistry-climate models, and machine learning."
 taglong: I synthesize field observations, remote sensing, model simulations, and machine learning to study urban air quality and chemistry-climate interaction.
 tagshort: I study urban air quality and chemistry-climate interaction.
 url: https://qdzhu.github.io  # switch back to https://qindanzhu.com once the domain is registered and pointed here
@@ -10,6 +10,13 @@ permalink: pretty
 repo: https://github.com/qdzhu/qdzhu.github.io
 
 # author settings
+
+social:
+  name: Qindan Zhu
+  links:
+    - https://scholar.google.com/citations?user=f80mfnEAAAAJ
+    - https://sites.google.com/cfa.harvard.edu/pollution-climate-lab/
+    - https://github.com/qdzhu
 
 author:
   name: Qindan Zhu

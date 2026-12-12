@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Publications
+description: "Peer-reviewed publications by Qindan Zhu on atmospheric chemistry, air quality, OH, ozone, NOx emissions, and chemistry-climate interactions."
 ---
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=f80mfnEAAAAJ&hl=en).

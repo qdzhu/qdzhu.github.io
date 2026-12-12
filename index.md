@@ -1,9 +1,11 @@
 ---
 layout: home
-title: Home
+title: Qindan Zhu – Atmospheric Scientist
 ---
 
-# About
+<h1 class="sr-only">Qindan Zhu – Atmospheric Scientist</h1>
+
+## About
 
 <div class="about">
   <div class="side">
@@ -29,7 +31,7 @@ I am an atmospheric scientist studying the interaction between air pollution and
   </div>
 </div>
 
-# News
+## News
 
 <ul class="news">
   <li><span class="date">Dec 2026</span><span markdown="span">I am leaving the Smithsonian Astrophysical Observatory on December 31, 2026.</span></li>
@@ -38,7 +40,7 @@ I am an atmospheric scientist studying the interaction between air pollution and
   <li><span class="date">2025</span><span markdown="span">New paper in ES&T on cooking emissions and zero-emission vehicle adoption in Los Angeles ([paper](https://pubs.acs.org/doi/full/10.1021/acs.est.5c00902)).</span></li>
 </ul>
 
-# Mentoring
+## Mentoring
 
 At SAO, I mentored the following members of the [Air Pollution–Climate Lab](https://sites.google.com/cfa.harvard.edu/pollution-climate-lab/group):
 
@@ -48,6 +50,6 @@ At SAO, I mentored the following members of the [Air Pollution–Climate Lab](ht
 - Manuel Perez-Carrasco, Postbaccalaureate Student (Spark Fellow)
 - Eric Mei, Visiting Student (DOD NDSEG Fellow; Ph.D. candidate, University of Washington)
 
-# Contact
+## Contact
 
 {% include contact.html %}

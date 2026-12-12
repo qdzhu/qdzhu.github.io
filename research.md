@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Research
+description: "Research by Qindan Zhu on OH and methane trends, ozone pollution in a warming climate, urban vegetation, TEMPO satellite air quality science, and airborne NOx flux measurements."
 ---
 
 ## Overview

@@ -1,7 +1,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{% if page.layout == "home" %}{{ site.title }}{% else %}{{ site.title }} &middot; {{ page.title }}{% endif %}</title>
+  <title>{% if page.layout == "home" %}{{ page.title }}{% else %}{{ site.title }} &middot; {{ page.title }}{% endif %}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -10,5 +10,15 @@
   <link rel="icon" type="image/png" href="{{ '/assets/atmosphere.png' | relative_url }}">
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ 'atom.xml' | relative_url }}">
   {% seo title=false %}
+  {% if page.layout == "home" %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Qindan Zhu","url":"{{ site.url }}/",
+   "image":"{{ site.url }}/assets/jpg/headshot-web.jpg","jobTitle":"Atmospheric Scientist",
+   "email":"mailto:qindan_zhu@berkeley.edu",
+   "alumniOf":[{"@type":"CollegeOrUniversity","name":"University of California, Berkeley"},{"@type":"CollegeOrUniversity","name":"Peking University"},{"@type":"CollegeOrUniversity","name":"Massachusetts Institute of Technology"}],
+   "knowsAbout":["atmospheric chemistry","air quality","chemistry-climate interactions","hydroxyl radical (OH)","methane","ozone","satellite remote sensing","TEMPO","WRF-Chem","machine learning"],
+   "sameAs":["https://scholar.google.com/citations?user=f80mfnEAAAAJ","https://sites.google.com/cfa.harvard.edu/pollution-climate-lab/","https://github.com/qdzhu"]}
+  </script>
+  {% endif %}
   {% include analytics.html %}
 </head>
