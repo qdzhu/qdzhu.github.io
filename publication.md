@@ -7,7 +7,23 @@ title: Publications
 
 [Link to my page on Google scholar](https://scholar.google.com/citations?user=f80mfnEAAAAJ&hl=en)
 
+## 2026
+
+**Zhu, Q.**, Neumann, N., Fiore, A. M., Pincus, R., Guan, J., Milly, G., Singer, C. E., Medeiros, B., & Giani, P. (2026). Uncertain natural emissions dampen the increase in tropospheric hydroxyl radical (OH) with idealized surface warming. Journal of Advances in Modeling Earth Systems, 18(3), e2025MS005248. [[Link]](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025MS005248) [[MIT News]](https://news.mit.edu/2026/complicated-future-methane-cleansing-molecule-0324)
+
+Tan, Z., Ma, X., Lu, K., Li, X., **Zhu, Q.**, Rohrer, F., ... & Zhang, Y. (2026). Governing atmospheric oxidation capacity is the key to synergistic air quality and climate gains. One Earth, 9(1), 101569. [[Link]](https://doi.org/10.1016/j.oneear.2025.101569)
+
+Jin, X., Kenagy, H. S., Li, C., **Zhu, Q.**, Fiore, A. M., & Cohen, R. C. (2026). Intersections between trends in NOx and VOCs and the impacts on chemistry of cities. In Urban and Regional Air Quality (Advances in Atmospheric Chemistry), 379–456. World Scientific. [[Link]](https://www.worldscientific.com/doi/abs/10.1142/9789819813384_0008)
+
+## 2025
+
+**Zhu, Q.**, Schwantes, R. H., Stockwell, C. E., Harkins, C., Lyu, C., Coggon, M., Yu, K. A., Warneke, C., ... & McDonald, B. C. (2025). Incorporating cooking emissions to better simulate the impact of zero-emission vehicle adoption on ozone pollution in Los Angeles. Environmental Science & Technology, 59(11), 5672–5682. [[Link]](https://pubs.acs.org/doi/full/10.1021/acs.est.5c00902)
+
+Stockwell, C. E., Coggon, M. M., Schwantes, R. H., Harkins, C., Verreyken, B., Lyu, C., **Zhu, Q.**, ... & Warneke, C. (2025). Urban ozone formation and sensitivities to volatile chemical products, cooking emissions, and NOx upwind of and within two Los Angeles Basin cities. Atmos. Chem. Phys., 25(2), 1121–1143. [[Link]](https://acp.copernicus.org/articles/25/1121/2025/)
+
 ## 2024
+
+Duncan, B. N., Anderson, D. C., Fiore, A. M., Joiner, J., Krotkov, N. A., Li, C., ... & **Zhu, Q.** (2024). Opinion: Beyond global means – novel space-based approaches to indirectly constrain the concentrations of and trends and variations in the tropospheric hydroxyl radical (OH). Atmos. Chem. Phys., 24(22), 13001–13023. [[Link]](https://acp.copernicus.org/articles/24/13001/2024/)
 
 Yu, X., Fiore, A. M., Santer, B. D., Correa, G. P., Lamarque, J. F., Ziemke, J. R., ... & **Zhu, Q.** (2024). Anthropogenic Fingerprint Detectable in Upper Tropospheric Ozone Trends Retrieved from Satellite. Environmental Science \& Technology. [[Link]](https://pubs.acs.org/doi/10.1021/acs.est.4c01289)
 

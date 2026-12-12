@@ -4,7 +4,7 @@ title: Qindan Zhu
 description: 
 taglong: I synthesize field observations, remote sensing, model simulations, and machine learning to study urban air quality and chemistry-climate interaction.
 tagshort: I study urban air quality and chemistry-climate interaction.
-url: https://qindanzhu.com
+url: https://qdzhu.github.io  # switch back to https://qindanzhu.com once the domain is registered and pointed here
 baseurl: ""
 permalink: pretty
 repo: https://github.com/qdzhu/qdzhu.github.io
@@ -13,7 +13,7 @@ repo: https://github.com/qdzhu/qdzhu.github.io
 
 author:
   name: Qindan Zhu
-  email: qdzhu@mit.edu
+  email: qindan_zhu@berkeley.edu
 photo: /assets/jpg/headshot.JPG
 
 # build settings

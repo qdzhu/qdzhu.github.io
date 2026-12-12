@@ -6,26 +6,44 @@ title: Research
 - toc
 {: toc }
 
-## Ongoing research
+## Overview
 
-### Interpret continental-scale OH trends in climate models
+My research bridges the atmospheric chemistry and climate communities. I combine satellite remote sensing, field observations, and machine learning with chemical transport and chemistry-climate models to understand how human activity and the biosphere shape chemistry-climate interactions, and to identify policies that deliver co-benefits for air pollution control and climate mitigation. Two questions guide this work:
+
+- **TEMPO-driven science:** How can the geostationary TEMPO satellite address air pollution problems that earlier satellites could not reach?
+- **Chemistry-climate interaction:** How are atmospheric chemistry and climate connected?
+
+## Research themes
+
+### OH and methane trends
 
 ![placeholder](/assets/oh-trend-climate.png "OH trends in CESM2 climate model")
 
-The hydroxyl radical (OH) lies at the nexus of climate and air quality as the primary oxidant for both reactive greenhouse gases and many hazardous air pollutants. The lifetime of methane, a major anthropogenic greenhouse gas causing about one-half of the warming of carbon dioxide since pre-industrial times, is largely set by the global integral of OH concentrations, which vary strongly in space and time.
+The hydroxyl radical (OH) sets the oxidizing capacity of the troposphere and controls the lifetime of methane, a major greenhouse gas responsible for about one-half of the warming of carbon dioxide since pre-industrial times. OH varies strongly in space and time, and its response to a warming climate remains uncertain.
 
-To better understand the spatiotemporal dynamics of OH, we utilize an existing 13-member ensemble of the CESM2-WACCM6 chemistry-climate coupled model spanning the years 1950 to 2014. A substantial spatial variation of historical trends of tropospheric column OH between 2005 and 2014 is observed. We then use a machine learning (ML) technique, a fully connected neural network, to emulate the annual mean tropospheric column OH and apply this emulator to identify the dominant drivers contributing to the regional variation in the OH trends.
+Using a 13-member ensemble of the CESM2-WACCM6 chemistry-climate model (1950–2014), we found substantial regional variation in tropospheric OH trends between 2005 and 2014 and showed how internal climate variability shapes them. We built a machine learning emulator of OH chemistry to identify the dominant drivers of these regional trends, and a simplified model (AquaChem) to study how OH responds to idealized surface warming. We found that uncertain natural emissions dampen the increase in OH under warming.
 
-### Develop RACM2B-VCP mechanism for WRF-Chem
+*Current work:* OH chemistry kinetics, lightning NOx, and a process-based methane emissions scheme.
+
+Publications: [Zhu et al., 2026, JAMES](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025MS005248); [Zhu et al., 2024, ERL](https://iopscience.iop.org/article/10.1088/1748-9326/ad4b47); [Fiore et al., 2024, Annu. Rev.](https://www.annualreviews.org/content/journals/10.1146/annurev-earth-032320-090307); [Duncan et al., 2024, ACP](https://acp.copernicus.org/articles/24/13001/2024/)
+
+### Ozone pollution in a warmer climate
 
 ![placeholder](/assets/vocs.webp "VOC in cities")
 
-Volatile organic compound (VOC) reactions with hydroxyl radicals (OH) and nitrogen oxides (NOx) fuel the production of air pollutants like ozone and particulate matter (PM). The representation of VOC chemistry remains challenging in reduced chemical mechanisms due to its complexity in speciation and reactions. We aim to develop a chemical mechanism that is compatible with WRF-Chem that better represents VOC chemistry in urban areas such as Los Angeles. We show that this chemical mechanism, RACM2B-VCP, is based on the RACM2_Berkeley2 mechanism and includes more complex oxygenated VOC chemistry to address the impact of VCP and cooking emissions. 
+Reactions of volatile organic compounds (VOCs) with OH and nitrogen oxides (NOx) fuel the production of ozone and particulate matter. We combine satellite observations, machine learning, and WRF-Chem to study how ozone formation responds to changes in emissions and climate.
 
-We will evaluate how well this RACM2B-VCP mechanism simulates VOC chemistry, ozone, and PM2.5 in WRF-Chem by comparing against a series of observations, including airborne measurements from the RECAP-CA field campaign, mobile and in-situ measurements from the SUNVEX field campaign as well as AQS networks in summer 2021 over the LA Basin. 
+With NOAA CSL, we developed RACM2B-VCP, a chemical mechanism for WRF-Chem that better represents oxygenated VOC chemistry and the impact of volatile chemical products (VCPs) and cooking emissions in cities such as Los Angeles. We evaluated it against airborne (RECAP-CA), mobile and in-situ (SUNVEX), and AQS network observations from summer 2021, and used it to show that including cooking emissions changes the simulated ozone benefits of California's zero-emission vehicle (ZEV) adoption in the LA Basin. Earlier, we used machine learning with satellite inputs to diagnose ozone sensitivity to NOx across 49 North American cities.
 
+*Current work:* ozone precursor emissions, extreme ozone events, and the air quality and climate co-benefits of ZEV adoption.
 
-## Past research
+Publications: [Zhu et al., 2025, EST](https://pubs.acs.org/doi/full/10.1021/acs.est.5c00902); [Zhu et al., 2024, ACP](https://acp.copernicus.org/articles/24/5265/2024/); [Pfannerstill et al., 2024, Science](https://www.science.org/doi/10.1126/science.adg8204)
+
+### Urban vegetation and forests
+
+Biogenic VOCs emitted by trees and other vegetation contribute to ozone and aerosol formation, including in cities, where urban greening is expanding and temperature-dependent emissions can dominate pollutant formation. We study how urban vegetation affects urban air pollution, and use satellite constellations to project how biogenic emissions will change.
+
+## Past research (Ph.D.)
 
 ### Airborne NO<sub>x</sub> flux measurement (RECAP-CA)
 
