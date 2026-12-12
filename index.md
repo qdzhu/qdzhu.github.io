@@ -11,7 +11,6 @@ title: Home
     <div class="id-card">
       <a class="row" href="mailto:qindan_zhu@berkeley.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9l5 3.5L17 9"/><path d="M2 17V7a2 2 0 012-2h16a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2z"/></svg><span>qindan_zhu@berkeley.edu</span></a>
       <a class="row" href="mailto:qindanzhu1995@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9l5 3.5L17 9"/><path d="M2 17V7a2 2 0 012-2h16a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2z"/></svg><span>qindanzhu1995@gmail.com</span></a>
-      <a class="row" href="https://scholar.google.com/citations?user=f80mfnEAAAAJ&hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg><span>Google Scholar</span></a>
       <a class="row" href="https://sites.google.com/cfa.harvard.edu/pollution-climate-lab/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-1a6 6 0 0112 0v1"/><path d="M16 5a3 3 0 010 6M18 14a5 5 0 013 5v1"/></svg><span>Pollution-Climate Lab</span></a>
     </div>
   </div>
