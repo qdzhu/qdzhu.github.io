@@ -6,7 +6,12 @@ title: Home
 # About
 
 <div class="about">
-  <img class="headshot" src="/assets/jpg/headshot-web.jpg" alt="Qindan Zhu">
+  <div class="side">
+    <img class="headshot" src="/assets/jpg/headshot-web.jpg" alt="Qindan Zhu">
+    <p class="emails"><span class="label">Email</span>
+      <a href="mailto:qindan_zhu@berkeley.edu">qindan_zhu@berkeley.edu</a>
+      <a href="mailto:qindanzhu1995@gmail.com">qindanzhu1995@gmail.com</a></p>
+  </div>
   <div markdown="1">
 
 I am an atmospheric scientist studying the interaction between air pollution and climate. I combine field observations, satellite remote sensing, chemical transport and chemistry-climate models, and machine learning, with a focus on policies that deliver co-benefits for air quality and climate mitigation.

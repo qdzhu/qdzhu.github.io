@@ -161,8 +161,16 @@ img { max-width: 100%; height: auto; }
   .nav-toggle:checked ~ nav { display: flex; }
   .hero-home { min-height: 70vh; }
   .about, .cards { grid-template-columns: 1fr; }
-  .about img.headshot { max-width: 240px; }
+  .about img.headshot { max-width: 100%; }
   .news li { grid-template-columns: 1fr; gap: 0; }
   .content h1, .content h2 { font-size: 28px; }
   .site-footer small { margin-left: 0; }
 }
+
+/* emails under headshot */
+.side .emails { margin: 14px 0 0; font-size: 15px; line-height: 1.6; word-break: break-all; }
+.side .emails a { display: block; }
+.side .emails .label {
+  display: block; font-family: var(--head); font-size: 18px; text-transform: uppercase; color: var(--ink);
+}
+@media (max-width: 760px) { .side { max-width: 240px; } }
