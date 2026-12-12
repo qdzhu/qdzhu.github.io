@@ -7,7 +7,7 @@ title: Home
 
 I am an atmospheric scientist studying the interaction between air pollution and climate. I combine field observations, satellite remote sensing, chemical transport and chemistry-climate models, and machine learning, with a focus on policies that deliver co-benefits for air quality and climate mitigation.
 
-**Current position.** Since September 2025, I have been a Permanent Track Scientist at the Smithsonian Astrophysical Observatory (SAO), Center for Astrophysics | Harvard & Smithsonian, where I lead the Air Pollution–Climate Lab. My group works on TEMPO-driven air quality science, hydroxyl radical (OH) and methane trends, ozone pollution in a warming climate, and the role of urban vegetation in urban air pollution. *I am leaving SAO on December 31, 2026.*
+**Current position.** Since September 2025, I have been a Permanent Track Scientist at the Smithsonian Astrophysical Observatory (SAO), Center for Astrophysics | Harvard & Smithsonian, where I lead the [Air Pollution–Climate Lab](https://sites.google.com/cfa.harvard.edu/pollution-climate-lab/). My group works on TEMPO-driven air quality science, hydroxyl radical (OH) and methane trends, ozone pollution in a warming climate, and the role of urban vegetation in urban air pollution. *I am leaving SAO on December 31, 2026.*
 
 **Previous positions.** From 2022 to 2025 I was a postdoc with Prof. Arlene Fiore at MIT, first as the NOAA Climate & Global Change (C&GC) Postdoctoral Fellow (2022–2024) and then as the MIT Houghton Postdoctoral Fellow (2024–2025). At MIT I studied OH, which lies at the nexus of climate and air quality as the primary oxidant for both reactive greenhouse gases and many hazardous air pollutants. I also worked with NOAA CSL to develop RACM2B-VCP, a chemical mechanism for WRF-Chem that better represents VOC chemistry and the impact of volatile chemical product (VCP) and cooking emissions in cities such as Los Angeles, and used it to evaluate how zero-emission vehicle policy reduces ozone pollution in the LA Basin.
 
@@ -22,7 +22,7 @@ I am an atmospheric scientist studying the interaction between air pollution and
 
 # Mentoring
 
-At SAO, I mentored:
+At SAO, I mentored the following members of the [Air Pollution–Climate Lab](https://sites.google.com/cfa.harvard.edu/pollution-climate-lab/group):
 
 - Madankui Tao, Postdoctoral Researcher
 - Samuel Beaudry, Predoctoral Researcher (Ph.D. candidate, UC Berkeley)
