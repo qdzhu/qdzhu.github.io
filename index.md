@@ -8,9 +8,12 @@ title: Home
 <div class="about">
   <div class="side">
     <img class="headshot" src="/assets/jpg/headshot-web.jpg" alt="Qindan Zhu">
-    <p class="emails"><span class="label">Email</span>
-      <a href="mailto:qindan_zhu@berkeley.edu">qindan_zhu@berkeley.edu</a>
-      <a href="mailto:qindanzhu1995@gmail.com">qindanzhu1995@gmail.com</a></p>
+    <div class="id-card">
+      <a class="row" href="mailto:qindan_zhu@berkeley.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9l5 3.5L17 9"/><path d="M2 17V7a2 2 0 012-2h16a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2z"/></svg><span>qindan_zhu@berkeley.edu</span></a>
+      <a class="row" href="mailto:qindanzhu1995@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9l5 3.5L17 9"/><path d="M2 17V7a2 2 0 012-2h16a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2z"/></svg><span>qindanzhu1995@gmail.com</span></a>
+      <a class="row" href="https://scholar.google.com/citations?user=f80mfnEAAAAJ&hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg><span>Google Scholar</span></a>
+      <a class="row" href="https://github.com/qdzhu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span>GitHub</span></a>
+    </div>
   </div>
   <div markdown="1">
 

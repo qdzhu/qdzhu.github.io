@@ -167,10 +167,26 @@ img { max-width: 100%; height: auto; }
   .site-footer small { margin-left: 0; }
 }
 
-/* emails under headshot */
-.side .emails { margin: 14px 0 0; font-size: 15px; line-height: 1.6; word-break: break-all; }
-.side .emails a { display: block; }
-.side .emails .label {
-  display: block; font-family: var(--head); font-size: 18px; text-transform: uppercase; color: var(--ink);
+/* contact card under headshot */
+.about .side { position: sticky; top: 76px; }
+.about .id-card {
+  margin-top: 16px; padding: 14px 16px 12px;
+  background: var(--mist-3); border-top: 5px solid var(--accent);
 }
-@media (max-width: 760px) { .side { max-width: 240px; } }
+.about .id-card .row {
+  display: flex; align-items: center; gap: 10px;
+  padding: 7px 0; font-size: 14.5px; line-height: 1.3;
+  color: var(--ink); border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.about .id-card .row:last-child { border-bottom: 0; }
+.about .id-card .row:hover { color: var(--link); text-decoration: none; }
+.about .id-card svg {
+  flex: none; width: 18px; height: 18px;
+  fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+  color: var(--muted);
+}
+.about .id-card .row:hover svg { color: var(--link); }
+@media (max-width: 760px) {
+  .about .side { position: static; max-width: 300px; }
+}
