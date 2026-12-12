@@ -1,0 +1,168 @@
+/* Style modeled on the Pollution-Climate Lab Google Site ("Vision" theme) */
+:root {
+  --ink: #212121;
+  --muted: #5f6368;
+  --line: #d6d9dc;
+  --accent: #f4d03f;      /* yellow underline bar */
+  --link: #1c5d8c;
+  --mist-1: #6f8b98;
+  --mist-2: #b9c9d1;
+  --mist-3: #e9eff2;
+  --head: "Oswald", "Arial Narrow", sans-serif;
+  --body: "Open Sans", -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--ink);
+  background: #fff;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+
+/* ---------- top bar ---------- */
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 56px; padding: 0 28px;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+}
+.brand {
+  font-family: var(--head); font-size: 21px; color: var(--ink);
+  letter-spacing: .2px;
+}
+.brand:hover { text-decoration: none; }
+.topbar nav { display: flex; gap: 6px; }
+.topbar nav a {
+  color: var(--ink); font-size: 16px; padding: 4px 10px; border-radius: 2px;
+}
+.topbar nav a:hover { text-decoration: none; background: #f1f1f1; }
+.topbar nav a.active { background: #212121; color: #fff; }
+.nav-toggle, .nav-burger { display: none; }
+
+/* ---------- hero ---------- */
+.hero {
+  position: relative;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 300px; padding: 48px 24px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse 60% 45% at 28% 30%, rgba(255,255,255,.55), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 75% 20%, rgba(255,255,255,.45), transparent 70%),
+    radial-gradient(ellipse 120% 35% at 50% 100%, rgba(255,255,255,.65), transparent 70%),
+    radial-gradient(ellipse 90% 20% at 70% 82%, rgba(255,255,255,.35), transparent 70%),
+    linear-gradient(180deg, var(--mist-1) 0%, var(--mist-2) 55%, var(--mist-3) 100%);
+  overflow: hidden;
+}
+.hero-home { min-height: calc(100vh - 56px); max-height: 760px; }
+.hero h1 {
+  margin: 0;
+  font-family: var(--head); font-weight: 400;
+  font-size: clamp(40px, 6vw, 64px);
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.hero-home h1 { font-weight: 600; text-transform: none; font-size: clamp(44px, 7vw, 76px); }
+.hero .bar {
+  display: block; width: min(440px, 70vw); height: 8px;
+  margin: 18px auto 0; background: var(--accent);
+}
+.hero-sub {
+  margin: 10px 0 0;
+  font-family: var(--head); font-weight: 500; font-size: clamp(24px, 3.4vw, 40px);
+}
+.hero-tag {
+  max-width: 900px; margin: 26px auto 0;
+  font-family: var(--head); font-weight: 300; font-size: clamp(20px, 2.6vw, 34px);
+  line-height: 1.35;
+}
+
+/* ---------- content ---------- */
+.wrap { max-width: 1150px; margin: 0 auto; padding: 0 24px; }
+.content { padding-top: 40px; padding-bottom: 64px; }
+.content h1, .content h2 {
+  font-family: var(--head); font-weight: 400;
+  font-size: 34px; line-height: 1.2;
+  text-transform: uppercase;
+  margin: 56px 0 24px; padding-bottom: 12px;
+  border-bottom: 1px solid var(--ink);
+}
+.content > h1:first-child, .content > h2:first-child { margin-top: 16px; }
+.content h3 {
+  font-family: var(--head); font-weight: 400;
+  font-size: 26px; line-height: 1.25; text-transform: uppercase;
+  margin: 40px 0 14px;
+}
+.content h3::after {
+  content: ""; display: block; width: 72px; height: 5px;
+  margin-top: 10px; background: var(--accent);
+}
+.content p, .content li { max-width: 900px; }
+.content ul { padding-left: 1.2em; }
+.content li { margin-bottom: 6px; }
+.content img {
+  display: block; max-height: 360px; width: auto; margin: 20px 0;
+}
+.content em { color: var(--muted); }
+
+/* home: photo + about */
+.about { display: grid; grid-template-columns: 260px 1fr; gap: 40px; align-items: start; }
+.about img.headshot { width: 100%; max-height: none; margin: 6px 0 0; border-radius: 2px; }
+.about p { margin-top: 0; }
+
+/* cards (research questions) */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin: 10px 0 20px; }
+.card {
+  text-align: center; padding: 34px 26px;
+  background: var(--mist-3); border-top: 6px solid var(--accent);
+}
+.card h3 { margin: 0 0 12px; }
+.card h3::after { margin: 10px auto 0; }
+.card p { margin: 0 auto; }
+
+/* news list */
+.news { list-style: none; padding: 0 !important; }
+.news li { max-width: none; display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); margin: 0; }
+.news .date { font-family: var(--head); font-size: 18px; color: var(--muted); }
+
+/* publications */
+.pubs p { padding-left: 14px; border-left: 3px solid transparent; }
+.pubs p:hover { border-left-color: var(--accent); }
+
+.contact-card p { margin: 0 0 12px; }
+
+/* footer */
+.site-footer { background: #212121; color: #ddd; padding: 28px 0; font-size: 14px; }
+.site-footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; }
+.site-footer a { color: #fff; }
+.site-footer small { margin-left: auto; color: #aaa; }
+
+/* ---------- small screens ---------- */
+@media (max-width: 760px) {
+  .topbar { padding: 0 16px; }
+  .nav-burger { display: block; width: 28px; height: 20px; position: relative; cursor: pointer; }
+  .nav-burger span, .nav-burger::before, .nav-burger::after {
+    content: ""; position: absolute; left: 0; right: 0; height: 2px; background: var(--ink);
+  }
+  .nav-burger::before { top: 0; } .nav-burger span { top: 9px; } .nav-burger::after { bottom: 0; }
+  .topbar nav {
+    display: none; position: absolute; top: 56px; left: 0; right: 0;
+    flex-direction: column; background: #fff; padding: 8px 16px 14px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+  .nav-toggle:checked ~ nav { display: flex; }
+  .hero-home { min-height: 70vh; }
+  .about, .cards { grid-template-columns: 1fr; }
+  .about img.headshot { max-width: 240px; }
+  .news li { grid-template-columns: 1fr; gap: 0; }
+  .content h1, .content h2 { font-size: 28px; }
+  .site-footer small { margin-left: 0; }
+}

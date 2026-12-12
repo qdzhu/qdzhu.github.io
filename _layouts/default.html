@@ -1,28 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
-
 {% include head.html %}
-
 <body>
-
-  {% if page.title == "Home" %}{% include particles-home.html %}{% endif %}
-  {% if page.title == "404" %}{% include particles-404.html %}{% endif %}
-
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col col-sm-10 col-md-8 col-lg-6">
-        {{ content }}
-      </div>
+  {% include nav.html %}
+  {% if page.layout == "home" %}
+  <section class="hero hero-home">
+    <div class="hero-inner">
+      <h1>{{ site.title }}</h1>
+      <p class="hero-sub">Atmospheric Scientist</p>
+      <p class="hero-tag">{{ site.taglong }}</p>
     </div>
-  </div>
-  <script src="{{ '/assets/js/bootstrap.min.js' | relative_url }}"></script>
-  {% if page.title != "404" %}
-  <script src="{{ '/assets/js/darkmode.js' | relative_url }}"></script>
+  </section>
+  {% else %}
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>{{ page.hero | default: page.title }}</h1>
+      <span class="bar"></span>
+    </div>
+  </section>
   {% endif %}
-  {% if page.title == "Home" or page.title == "404" %}
-  <script src="{{ '/assets/js/particles.min.js' | relative_url }}"></script>
-  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
-  {% endif %}
+  <main class="wrap content">
+    {{ content }}
+  </main>
+  {% include footer.html %}
 </body>
-
 </html>

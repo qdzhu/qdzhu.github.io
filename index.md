@@ -5,20 +5,31 @@ title: Home
 
 # About
 
+<div class="about">
+  <img class="headshot" src="/assets/jpg/headshot-web.jpg" alt="Qindan Zhu">
+  <div markdown="1">
+
 I am an atmospheric scientist studying the interaction between air pollution and climate. I combine field observations, satellite remote sensing, chemical transport and chemistry-climate models, and machine learning, with a focus on policies that deliver co-benefits for air quality and climate mitigation.
 
-**Current position.** Since September 2025, I have been a Permanent Track Scientist at the Smithsonian Astrophysical Observatory (SAO), Center for Astrophysics | Harvard & Smithsonian, where I lead the [Air Pollution–Climate Lab](https://sites.google.com/cfa.harvard.edu/pollution-climate-lab/). My group works on TEMPO-driven air quality science, hydroxyl radical (OH) and methane trends, ozone pollution in a warming climate, and the role of urban vegetation in urban air pollution. *I am leaving SAO on December 31, 2026.*
+**Current position.** Since September 2025, I have been a Permanent Track Scientist at the Smithsonian Astrophysical Observatory (SAO), Center for Astrophysics &#124; Harvard & Smithsonian, where I lead the [Air Pollution–Climate Lab](https://sites.google.com/cfa.harvard.edu/pollution-climate-lab/). My group works on TEMPO-driven air quality science, hydroxyl radical (OH) and methane trends, ozone pollution in a warming climate, and the role of urban vegetation in urban air pollution. *I am leaving SAO on December 31, 2026.*
 
 **Previous positions.** From 2022 to 2025 I was a postdoc with Prof. Arlene Fiore at MIT, first as the NOAA Climate & Global Change (C&GC) Postdoctoral Fellow (2022–2024) and then as the MIT Houghton Postdoctoral Fellow (2024–2025). At MIT I studied OH, which lies at the nexus of climate and air quality as the primary oxidant for both reactive greenhouse gases and many hazardous air pollutants. I also worked with NOAA CSL to develop RACM2B-VCP, a chemical mechanism for WRF-Chem that better represents VOC chemistry and the impact of volatile chemical product (VCP) and cooking emissions in cities such as Los Angeles, and used it to evaluate how zero-emission vehicle policy reduces ozone pollution in the LA Basin.
 
 **Education.** I earned a BS in Environmental Science and a double-major BS in Mathematics from Peking University in 2017, and a Ph.D. in Earth and Planetary Science with Prof. Ron Cohen at UC Berkeley in 2022. At Berkeley I helped develop the [Berkeley High Resolution (BEHR) NO2 product v3.0B](https://behr.cchem.berkeley.edu/berkeley-high-resolution-no2-product/). My Ph.D. work used satellite observations to better understand tropospheric chemistry, including lightning NOx and urban OH trends, and airborne flux measurements to evaluate anthropogenic NOx emissions and estimate soil NOx emissions over the San Joaquin Valley.
 
+[CV (PDF)](/cv.pdf) &nbsp;·&nbsp; [Research](/research/) &nbsp;·&nbsp; [Publications](/publication/) &nbsp;·&nbsp; [Google Scholar](https://scholar.google.com/citations?user=f80mfnEAAAAJ&hl=en)
+
+  </div>
+</div>
+
 # News
 
-- **Dec 2026** — I am leaving the Smithsonian Astrophysical Observatory on December 31, 2026.
-- **Apr 2026** — New paper in JAMES on how uncertain natural emissions dampen the OH increase under warming ([paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025MS005248)), featured in [MIT News](https://news.mit.edu/2026/complicated-future-methane-cleansing-molecule-0324).
-- **Sep 2025** — Started as a Permanent Track Scientist at the Center for Astrophysics | Harvard & Smithsonian.
-- **2025** — New paper in ES&T on cooking emissions and zero-emission vehicle adoption in Los Angeles ([paper](https://pubs.acs.org/doi/full/10.1021/acs.est.5c00902)).
+<ul class="news">
+  <li><span class="date">Dec 2026</span><span markdown="span">I am leaving the Smithsonian Astrophysical Observatory on December 31, 2026.</span></li>
+  <li><span class="date">Apr 2026</span><span markdown="span">New paper in JAMES on how uncertain natural emissions dampen the OH increase under warming ([paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025MS005248)), featured in [MIT News](https://news.mit.edu/2026/complicated-future-methane-cleansing-molecule-0324).</span></li>
+  <li><span class="date">Sep 2025</span><span markdown="span">Started as a Permanent Track Scientist at the Center for Astrophysics &#124; Harvard & Smithsonian.</span></li>
+  <li><span class="date">2025</span><span markdown="span">New paper in ES&T on cooking emissions and zero-emission vehicle adoption in Los Angeles ([paper](https://pubs.acs.org/doi/full/10.1021/acs.est.5c00902)).</span></li>
+</ul>
 
 # Mentoring
 
@@ -30,13 +41,6 @@ At SAO, I mentored the following members of the [Air Pollution–Climate Lab](ht
 - Manuel Perez-Carrasco, Postbaccalaureate Student (Spark Fellow)
 - Eric Mei, Visiting Student (DOD NDSEG Fellow; Ph.D. candidate, University of Washington)
 
-[CV](/cv.pdf) 
-
-[Research](/research) 
-
-[Publications](/publication) 
+# Contact
 
 {% include contact.html %}
-
-
-

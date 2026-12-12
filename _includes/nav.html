@@ -1,0 +1,11 @@
+<header class="topbar">
+  <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+  <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
+  <nav>
+    {% assign links = "Home|/,Research|/research/,Publications|/publication/,CV|/cv.pdf" | split: "," %}
+    {% for l in links %}{% assign p = l | split: "|" %}
+    <a href="{{ p[1] | relative_url }}"{% if page.url == p[1] %} class="active"{% endif %}>{{ p[0] }}</a>
+    {% endfor %}
+  </nav>
+</header>

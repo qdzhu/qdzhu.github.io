@@ -1,17 +1,16 @@
 ---
-layout: cv
+layout: page
 title: Research
 ---
-
-- toc
-{: toc }
 
 ## Overview
 
 My research bridges the atmospheric chemistry and climate communities. I combine satellite remote sensing, field observations, and machine learning with chemical transport and chemistry-climate models to understand how human activity and the biosphere shape chemistry-climate interactions, and to identify policies that deliver co-benefits for air pollution control and climate mitigation. Two questions guide this work:
 
-- **TEMPO-driven science:** How can the geostationary TEMPO satellite address air pollution problems that earlier satellites could not reach?
-- **Chemistry-climate interaction:** How are atmospheric chemistry and climate connected?
+<div class="cards">
+  <div class="card"><h3>TEMPO-driven science</h3><p>How can the geostationary TEMPO satellite address air pollution problems that earlier satellites could not reach?</p></div>
+  <div class="card"><h3>Chemistry-climate interaction</h3><p>How are atmospheric chemistry and climate connected?</p></div>
+</div>
 
 ## Research themes
 

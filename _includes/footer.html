@@ -1,4 +1,9 @@
-<footer>
-  <small>&copy; <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: '%Y' }}</time>
-    {{ site.author.name }}. All rights reserved.</small>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>{{ site.author.name }}</span>
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+    <a href="https://scholar.google.com/citations?user=f80mfnEAAAAJ&hl=en">Google Scholar</a>
+    <a href="https://github.com/qdzhu">GitHub</a>
+    <small>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</small>
+  </div>
 </footer>

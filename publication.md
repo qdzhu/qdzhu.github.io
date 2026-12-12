@@ -1,11 +1,11 @@
 ---
-layout: cv
+layout: page
 title: Publications
 ---
 
-# Publications
+Full list on [Google Scholar](https://scholar.google.com/citations?user=f80mfnEAAAAJ&hl=en).
 
-[Link to my page on Google scholar](https://scholar.google.com/citations?user=f80mfnEAAAAJ&hl=en)
+<div class="pubs" markdown="1">
 
 ## 2026
 
@@ -91,3 +91,4 @@ Mak, H. W. L., Laughner, J. L., Fung, J. C. H., **Zhu, Q.**, & Cohen, R. C. (201
 
 Wang, H., Lu, K., Chen, X., **Zhu, Q.**, Chen, Q., Guo, S., ... & Zhang, Y. (2017). High N2O5 concentrations observed in urban Beijing: Implications of a large nitrate formation pathway. Environmental Science & Technology Letters, 4(10), 416-420. [[Link]](https://pubs.acs.org/doi/10.1021/acs.estlett.7b00341)
 
+</div>
