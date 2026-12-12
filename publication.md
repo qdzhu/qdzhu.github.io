@@ -17,6 +17,8 @@ Jin, X., Kenagy, H. S., Li, C., **Zhu, Q.**, Fiore, A. M., & Cohen, R. C. (2026)
 
 ## 2025
 
+Ma, X., **Zhu, Q.**, Tan, Z., Lu, K., Li, K., Lu, X., Wang, H., & Zhang, Y. (2025). The two faces of tropospheric ozone: a harmful yet essential constituent. National Science Review, 12(12), nwaf491. [[Link]](https://doi.org/10.1093/nsr/nwaf491)
+
 **Zhu, Q.**, Schwantes, R. H., Stockwell, C. E., Harkins, C., Lyu, C., Coggon, M., Yu, K. A., Warneke, C., ... & McDonald, B. C. (2025). Incorporating cooking emissions to better simulate the impact of zero-emission vehicle adoption on ozone pollution in Los Angeles. Environmental Science & Technology, 59(11), 5672–5682. [[Link]](https://pubs.acs.org/doi/full/10.1021/acs.est.5c00902)
 
 Stockwell, C. E., Coggon, M. M., Schwantes, R. H., Harkins, C., Verreyken, B., Lyu, C., **Zhu, Q.**, ... & Warneke, C. (2025). Urban ozone formation and sensitivities to volatile chemical products, cooking emissions, and NOx upwind of and within two Los Angeles Basin cities. Atmos. Chem. Phys., 25(2), 1121–1143. [[Link]](https://acp.copernicus.org/articles/25/1121/2025/)
